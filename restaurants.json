@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-22",
  "chains": {
   "chickfila": {
    "name": "Chick-fil-A",
@@ -9,7 +9,7 @@
     "cfa"
    ],
    "source": "https://www.chick-fil-a.com/nutrition-allergens",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Chick-fil-A Chick-n-Minis",
@@ -276,14 +276,6 @@
      "p": 4
     },
     {
-     "name": "Breakfast Waffle",
-     "serving": "67g",
-     "cal": 310,
-     "f": 14,
-     "c": 46,
-     "p": 4
-    },
-    {
      "name": "Buttery Biscuit",
      "serving": "81g",
      "cal": 350,
@@ -364,22 +356,6 @@
      "p": 13
     },
     {
-     "name": "Chicken & Waffles Breakfast Sandwich w/ Chick-fil-A Filet",
-     "serving": "150g",
-     "cal": 530,
-     "f": 26,
-     "c": 55,
-     "p": 22
-    },
-    {
-     "name": "Chicken & Waffles Breakfast Sandwich w/ Spicy Filet",
-     "serving": "150g",
-     "cal": 530,
-     "f": 25,
-     "c": 54,
-     "p": 23
-    },
-    {
      "name": "Chick-fil-A Chicken Biscuit",
      "serving": "153g",
      "cal": 460,
@@ -450,14 +426,6 @@
      "f": 8,
      "c": 29,
      "p": 27
-    },
-    {
-     "name": "Chicken & Waffles Breakfast Sandwich w/ Grilled Filet",
-     "serving": "129g",
-     "cal": 440,
-     "f": 19,
-     "c": 47,
-     "p": 20
     },
     {
      "name": "Chick-fil-A Deluxe Sandwich",
@@ -708,36 +676,12 @@
      "p": 43
     },
     {
-     "name": "Chicken & Waffles Sandwich w/ Chick-fil-A Filet",
-     "serving": "210g",
-     "cal": 690,
-     "f": 34,
-     "c": 66,
-     "p": 32
-    },
-    {
-     "name": "Chicken & Waffles Sandwich w/ Spicy Filet",
-     "serving": "215g",
-     "cal": 710,
-     "f": 35,
-     "c": 70,
-     "p": 31
-    },
-    {
      "name": "Grilled Chicken Sandwich",
      "serving": "206g",
      "cal": 390,
      "f": 11,
      "c": 45,
      "p": 28
-    },
-    {
-     "name": "Chicken & Waffles Sandwich w/ Grilled Filet",
-     "serving": "179g",
-     "cal": 540,
-     "f": 24,
-     "c": 55,
-     "p": 29
     },
     {
      "name": "Cobb Salad",
@@ -1290,30 +1234,6 @@
      "f": 21,
      "c": 47,
      "p": 4
-    },
-    {
-     "name": "S'mores Frosted Coffee",
-     "serving": "382g",
-     "cal": 400,
-     "f": 8,
-     "c": 77,
-     "p": 7
-    },
-    {
-     "name": "S'mores Milkshake",
-     "serving": "411g",
-     "cal": 640,
-     "f": 19,
-     "c": 109,
-     "p": 12
-    },
-    {
-     "name": "Toasted Marshmallow Whipped Topping",
-     "serving": "23g",
-     "cal": 60,
-     "f": 3,
-     "c": 7,
-     "p": 1
     },
     {
      "name": "Dr Pepper Float",
@@ -1924,14 +1844,6 @@
      "p": 0
     },
     {
-     "name": "Toasted Marshmallow Hot Coffee",
-     "serving": "380g",
-     "cal": 110,
-     "f": 0,
-     "c": 26,
-     "p": 0
-    },
-    {
      "name": "Iced Coffee",
      "serving": "661g",
      "cal": 200,
@@ -1988,22 +1900,6 @@
      "p": 0
     },
     {
-     "name": "Toasted Marshmallow Cream Cold Brew",
-     "serving": "712g",
-     "cal": 530,
-     "f": 17,
-     "c": 87,
-     "p": 8
-    },
-    {
-     "name": "Toasted Marshmallow Iced Coffee",
-     "serving": "683g",
-     "cal": 270,
-     "f": 4,
-     "c": 50,
-     "p": 7
-    },
-    {
      "name": "Simply Orange",
      "serving": "326g",
      "cal": 160,
@@ -2052,12 +1948,28 @@
      "p": 0
     },
     {
+     "name": "Peppermint Hot Coffee",
+     "serving": "369g",
+     "cal": 80,
+     "f": 0,
+     "c": 19,
+     "p": 0
+    },
+    {
+     "name": "Peppermint Iced Coffee",
+     "serving": "695g",
+     "cal": 240,
+     "f": 4.5,
+     "c": 41,
+     "p": 8
+    },
+    {
      "name": "Cream Cold Brew",
-     "serving": "700g",
-     "cal": 520,
-     "f": 22,
-     "c": 75,
-     "p": 9
+     "serving": "695g",
+     "cal": 480,
+     "f": 17,
+     "c": 77,
+     "p": 8
     },
     {
      "name": "Caramel Cream Cold Brew",
@@ -2109,10 +2021,10 @@
     },
     {
      "name": "Hot Coffee",
-     "serving": "340g",
-     "cal": 0,
+     "serving": "369g",
+     "cal": 80,
      "f": 0,
-     "c": 0,
+     "c": 19,
      "p": 0
     },
     {
@@ -2250,14 +2162,6 @@
      "f": 19,
      "c": 16,
      "p": 0
-    },
-    {
-     "name": "Waffle",
-     "serving": "83g",
-     "cal": 380,
-     "f": 18,
-     "c": 52,
-     "p": 5
     },
     {
      "name": "Gluten Free Bun",
@@ -2997,7 +2901,7 @@
     "dd"
    ],
    "source": "https://www.dunkindonuts.com/en/menu/nutrition",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Cookie Butter Cold Brew - Large",
@@ -9424,7 +9328,7 @@
     "wendy"
    ],
    "source": "https://order.wendys.com/us/en/national/menu",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Dave's Single",
@@ -9492,9 +9396,9 @@
     {
      "name": "Jr. Cheeseburger Deluxe",
      "serving": "",
-     "cal": 330,
-     "f": 19,
-     "c": 25,
+     "cal": 270,
+     "f": 13,
+     "c": 23,
      "p": 15,
      "carbsEstimated": true
     },
@@ -9643,6 +9547,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Baconator Fries",
+     "serving": "",
+     "cal": 450,
+     "f": 25,
+     "c": 42,
+     "p": 14,
+     "carbsEstimated": true
+    },
+    {
      "name": "Milk",
      "serving": "",
      "cal": 90,
@@ -9724,12 +9637,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Baconator Fries",
+     "name": "Large Vanilla Frosty",
      "serving": "",
-     "cal": 450,
-     "f": 25,
-     "c": 42,
-     "p": 14,
+     "cal": 510,
+     "f": 15,
+     "c": 79,
+     "p": 15,
      "carbsEstimated": true
     },
     {
@@ -9841,6 +9754,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Small Diet Coke",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Medium Diet Coke",
      "serving": "",
      "cal": 0,
@@ -9900,6 +9822,15 @@
      "cal": 240,
      "f": 0,
      "c": 60,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Sprite",
+     "serving": "",
+     "cal": 300,
+     "f": 0,
+     "c": 75,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9976,11 +9907,11 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Diet Coke",
+     "name": "Large All-Natural Lemonade",
      "serving": "",
-     "cal": 0,
+     "cal": 330,
      "f": 0,
-     "c": 0,
+     "c": 83,
      "p": 0,
      "carbsEstimated": true
     },
@@ -10057,15 +9988,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large All-Natural Lemonade",
-     "serving": "",
-     "cal": 330,
-     "f": 0,
-     "c": 83,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
      "name": "Kids' Hamburger",
      "serving": "",
      "cal": 230,
@@ -10084,30 +10006,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Sprite",
-     "serving": "",
-     "cal": 300,
-     "f": 0,
-     "c": 75,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Crispy Chicken BLT - Test",
+     "name": "Crispy Chicken BLT",
      "serving": "",
      "cal": 420,
      "f": 23,
      "c": 33,
      "p": 20,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Large Vanilla Frosty",
-     "serving": "",
-     "cal": 510,
-     "f": 15,
-     "c": 79,
-     "p": 15,
      "carbsEstimated": true
     },
     {
@@ -10156,21 +10060,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Barq's Root Beer",
+     "name": "Sausage Gravy & Biscuit",
      "serving": "",
-     "cal": 180,
-     "f": 0,
-     "c": 45,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Barq's Root Beer",
-     "serving": "",
-     "cal": 260,
-     "f": 0,
-     "c": 65,
-     "p": 0,
+     "cal": 410,
+     "f": 23,
+     "c": 44,
+     "p": 7,
      "carbsEstimated": true
     },
     {
@@ -10201,12 +10096,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Sausage Gravy & Biscuit",
+     "name": "Medium Barq's Root Beer",
      "serving": "",
-     "cal": 410,
-     "f": 23,
-     "c": 44,
-     "p": 7,
+     "cal": 260,
+     "f": 0,
+     "c": 65,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Barq's Root Beer",
+     "serving": "",
+     "cal": 180,
+     "f": 0,
+     "c": 45,
+     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -10264,6 +10168,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Honest Kids Fruit Punch",
+     "serving": "",
+     "cal": 35,
+     "f": 0,
+     "c": 9,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Bacon Double Stack",
      "serving": "",
      "cal": 420,
@@ -10306,15 +10219,6 @@
      "f": 0,
      "c": 37,
      "p": 3,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Honest Kids Fruit Punch",
-     "serving": "",
-     "cal": 35,
-     "f": 0,
-     "c": 9,
-     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -10417,11 +10321,47 @@
      "carbsEstimated": true
     },
     {
+     "name": "Spicy Nuggs Party Pack",
+     "serving": "",
+     "cal": 2340,
+     "f": 153,
+     "c": 113,
+     "p": 128,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Crispy Nuggs Party Pack",
+     "serving": "",
+     "cal": 2260,
+     "f": 145,
+     "c": 116,
+     "p": 123,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Physical Frosty Key Tag",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Single Big Bacon Classic",
+     "serving": "",
+     "cal": 600,
+     "f": 37,
+     "c": 32,
+     "p": 35,
+     "carbsEstimated": true
+    },
+    {
      "name": "Big Bacon Classic Double",
      "serving": "",
-     "cal": 860,
+     "cal": 850,
      "f": 55,
-     "c": 36,
+     "c": 34,
      "p": 55,
      "carbsEstimated": true
     },
@@ -10441,33 +10381,6 @@
      "f": 0,
      "c": 35,
      "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Spicy Nuggs Party Pack",
-     "serving": "",
-     "cal": 2340,
-     "f": 153,
-     "c": 113,
-     "p": 128,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Crispy Nuggs Party Pack",
-     "serving": "",
-     "cal": 2260,
-     "f": 145,
-     "c": 116,
-     "p": 123,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Single Big Bacon Classic",
-     "serving": "",
-     "cal": 610,
-     "f": 37,
-     "c": 34,
-     "p": 35,
      "carbsEstimated": true
     },
     {
@@ -10543,6 +10456,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Digital Frosty Key Tag",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Small Pineapple Mango Lemonade",
      "serving": "",
      "cal": 230,
@@ -10590,10 +10512,10 @@
     {
      "name": "Grilled Chicken Ranch Wrap",
      "serving": "",
-     "cal": 420,
+     "cal": 410,
      "f": 16,
-     "c": 41,
-     "p": 28,
+     "c": 40,
+     "p": 27,
      "carbsEstimated": true
     },
     {
@@ -10777,21 +10699,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Caramel Crunch Vanilla Frosty Fusion",
-     "serving": "",
-     "cal": 580,
-     "f": 14,
-     "c": 102,
-     "p": 12,
-     "carbsEstimated": true
-    },
-    {
      "name": "Small Caramel Crunch Vanilla Frosty Fusion",
      "serving": "",
      "cal": 410,
      "f": 10,
      "c": 71,
      "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Caramel Crunch Vanilla Frosty Fusion",
+     "serving": "",
+     "cal": 580,
+     "f": 14,
+     "c": 102,
+     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -10939,6 +10861,51 @@
      "carbsEstimated": true
     },
     {
+     "name": "Small Caramel Vanilla Frosty Swirl",
+     "serving": "",
+     "cal": 370,
+     "f": 9,
+     "c": 63,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Caramel Vanilla Frosty Swirl",
+     "serving": "",
+     "cal": 460,
+     "f": 12,
+     "c": 76,
+     "p": 12,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Caramel Vanilla Frosty Swirl",
+     "serving": "",
+     "cal": 560,
+     "f": 15,
+     "c": 91,
+     "p": 15,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Brownie Batter Chocolate Frosty Swirl",
+     "serving": "",
+     "cal": 480,
+     "f": 24,
+     "c": 57,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Brownie Batter Chocolate Frosty Swirl",
+     "serving": "",
+     "cal": 580,
+     "f": 27,
+     "c": 72,
+     "p": 12,
+     "carbsEstimated": true
+    },
+    {
      "name": "Large Brownie Batter Chocolate Frosty Swirl",
      "serving": "",
      "cal": 680,
@@ -10981,51 +10948,6 @@
      "f": 10,
      "c": 61,
      "p": 9,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Large Caramel Vanilla Frosty Swirl",
-     "serving": "",
-     "cal": 560,
-     "f": 15,
-     "c": 91,
-     "p": 15,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Small Brownie Batter Chocolate Frosty Swirl",
-     "serving": "",
-     "cal": 480,
-     "f": 24,
-     "c": 57,
-     "p": 9,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Brownie Batter Chocolate Frosty Swirl",
-     "serving": "",
-     "cal": 580,
-     "f": 27,
-     "c": 72,
-     "p": 12,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Small Caramel Vanilla Frosty Swirl",
-     "serving": "",
-     "cal": 370,
-     "f": 9,
-     "c": 63,
-     "p": 9,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Caramel Vanilla Frosty Swirl",
-     "serving": "",
-     "cal": 460,
-     "f": 12,
-     "c": 76,
-     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -11155,15 +11077,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Cold Brew with Cream and Sugar",
-     "serving": "",
-     "cal": 270,
-     "f": 12,
-     "c": 40,
-     "p": 1,
-     "carbsEstimated": true
-    },
-    {
      "name": "Small Cold Brew with Cream and Sugar",
      "serving": "",
      "cal": 110,
@@ -11178,6 +11091,15 @@
      "cal": 190,
      "f": 8,
      "c": 29,
+     "p": 1,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Cold Brew with Cream and Sugar",
+     "serving": "",
+     "cal": 270,
+     "f": 12,
+     "c": 40,
      "p": 1,
      "carbsEstimated": true
     },
@@ -11317,7 +11239,7 @@
      "carbsEstimated": true
     },
     {
-     "name": "Kid Small Cookie Dough Frosty Fusion, Vanilla",
+     "name": "Kid Cookie Dough Frosty Fusion, Vanilla",
      "serving": "",
      "cal": 540,
      "f": 24,
@@ -11326,7 +11248,7 @@
      "carbsEstimated": true
     },
     {
-     "name": "Kid Small Cookie Dough Frosty Fusion, Chocolate",
+     "name": "Kid Cookie Dough Frosty Fusion, Chocolate",
      "serving": "",
      "cal": 540,
      "f": 25,
@@ -11389,21 +11311,165 @@
      "carbsEstimated": true
     },
     {
-     "name": "10 PC. Chicken Nuggets",
-     "serving": "",
-     "cal": 430,
-     "f": 27,
-     "c": 24,
-     "p": 23,
-     "carbsEstimated": true
-    },
-    {
      "name": "6 PC. Chicken Nuggets",
      "serving": "",
      "cal": 260,
      "f": 16,
      "c": 15,
      "p": 14,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Collectible Knit Hat",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Peppermint Brownie Frosty Fusion, Vanilla",
+     "serving": "",
+     "cal": 500,
+     "f": 22,
+     "c": 67,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Peppermint Brownie Frosty Fusion, Chocolate",
+     "serving": "",
+     "cal": 500,
+     "f": 22,
+     "c": 67,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Peppermint Brownie Frosty Fusion, Vanilla",
+     "serving": "",
+     "cal": 710,
+     "f": 30,
+     "c": 97,
+     "p": 13,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Peppermint Brownie Frosty Fusion, Vanilla",
+     "serving": "",
+     "cal": 890,
+     "f": 37,
+     "c": 122,
+     "p": 17,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Peppermint Brownie Frosty Fusion, Chocolate",
+     "serving": "",
+     "cal": 710,
+     "f": 30,
+     "c": 97,
+     "p": 13,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Peppermint Brownie Frosty Fusion, Chocolate",
+     "serving": "",
+     "cal": 890,
+     "f": 38,
+     "c": 120,
+     "p": 17,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Peppermint Frosty Swirl, Vanilla",
+     "serving": "",
+     "cal": 450,
+     "f": 20,
+     "c": 60,
+     "p": 8,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Peppermint Frosty Swirl, Chocolate",
+     "serving": "",
+     "cal": 450,
+     "f": 20,
+     "c": 60,
+     "p": 8,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Peppermint Frosty Swirl, Vanilla",
+     "serving": "",
+     "cal": 570,
+     "f": 25,
+     "c": 75,
+     "p": 11,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Peppermint Frosty Swirl, Vanilla",
+     "serving": "",
+     "cal": 670,
+     "f": 28,
+     "c": 91,
+     "p": 14,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Peppermint Frosty Swirl, Chocolate",
+     "serving": "",
+     "cal": 570,
+     "f": 25,
+     "c": 75,
+     "p": 11,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Peppermint Frosty Swirl, Chocolate",
+     "serving": "",
+     "cal": 670,
+     "f": 28,
+     "c": 91,
+     "p": 14,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Km Peppermint Brownie Frosty Fusion, Vanilla",
+     "serving": "",
+     "cal": 500,
+     "f": 22,
+     "c": 67,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Km Peppermint Brownie Frosty Fusion, Chocolate",
+     "serving": "",
+     "cal": 500,
+     "f": 22,
+     "c": 67,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Km Peppermint Frosty Swirl, Vanilla",
+     "serving": "",
+     "cal": 450,
+     "f": 20,
+     "c": 60,
+     "p": 8,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Km Small Peppermint Frosty Swirl, Chocolate",
+     "serving": "",
+     "cal": 450,
+     "f": 20,
+     "c": 60,
+     "p": 8,
      "carbsEstimated": true
     }
    ]
@@ -11416,7 +11482,7 @@
     "mickey ds"
    ],
    "source": "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Baked Hot Apple Pie",
@@ -13346,7 +13412,7 @@
     "subway"
    ],
    "source": "https://www.subway.com/en-us/menunutrition/nutrition",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "6\" Steak Philly",
@@ -15978,7 +16044,7 @@
     "fiveguys"
    ],
    "source": "https://www.fiveguys.com/nutritional-allergy-information/",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Mini Fries",
@@ -22545,7 +22611,7 @@
     "wayback burgers"
    ],
    "source": "https://waybackburgers.com/nutritional-info/",
-   "updated": "2026-11-15",
+   "updated": "2026-11-22",
    "items": [
     {
      "name": "Classic",
@@ -23055,12 +23121,12 @@
   }
  },
  "status": {
-  "chickfila": "ok: 372 items",
+  "chickfila": "ok: 360 items",
   "dunkin": "ok: 802 items",
   "mcdonalds": "ok: 240 items",
   "subway": "ok: 200 items",
   "wayback": "ok: 56 items",
   "fiveguys": "ok: 78 items",
-  "wendys": "ok: 220 items"
+  "wendys": "ok: 238 items"
  }
 }

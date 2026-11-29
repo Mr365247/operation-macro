@@ -1,7 +1,7 @@
 {
  "school": "North Providence High School",
  "source": "https://npsd.nutrislice.com/menu/north-providence-high",
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "items": [
   {
    "name": "Aloha Pizza",
@@ -21,7 +21,7 @@
    "f": 4,
    "serving": "0.5 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Apple Cinnamon Cheerios",
@@ -31,7 +31,7 @@
    "f": 2,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Apple Crisp",
@@ -51,7 +51,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Apple Pie Overnight Oatmeal",
@@ -71,7 +71,7 @@
    "f": 12,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Applesauce",
@@ -111,7 +111,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Bacon",
@@ -131,7 +131,7 @@
    "f": 11,
    "serving": "1 sandwich",
    "meal": "Breakfast",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-21"
   },
   {
    "name": "Baja Beans",
@@ -151,7 +151,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-09"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Baked Chicken",
@@ -181,7 +181,7 @@
    "f": 0,
    "serving": "1 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Banana ShriBark Round Bar",
@@ -211,7 +211,7 @@
    "f": 0.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-28"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "BBQ Cheddar Chicken Sandwich",
@@ -221,7 +221,7 @@
    "f": 17,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-10-02"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "BBQ Chicken Flatbread",
@@ -241,7 +241,7 @@
    "f": 14,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-19"
+   "lastServed": "2026-12-17"
   },
   {
    "name": "BBQ Chicken Thigh",
@@ -251,7 +251,7 @@
    "f": 5,
    "serving": "1 serving",
    "meal": "Lunch",
-   "lastServed": "2026-10-27"
+   "lastServed": "2026-12-02"
   },
   {
    "name": "BBQ Chicken w/ Peppers & Mushrooms Pizza",
@@ -265,13 +265,13 @@
   },
   {
    "name": "BBQ Pulled Pork",
-   "cal": 120,
-   "p": 10,
-   "c": 1,
-   "f": 8,
+   "cal": 220,
+   "p": 18,
+   "c": 3,
+   "f": 15,
    "serving": "1 serving",
    "meal": "Lunch",
-   "lastServed": "2026-10-30"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "BBQ Pulled Pork Sandwich",
@@ -311,7 +311,17 @@
    "f": 10,
    "serving": "1 serving",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
+  },
+  {
+   "name": "Black Beans with Cilantro",
+   "cal": 100,
+   "p": 7,
+   "c": 19,
+   "f": 0,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-02"
   },
   {
    "name": "Blueberry Parfait with Granola",
@@ -321,7 +331,7 @@
    "f": 5,
    "serving": "1 each",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Blueberry ShriBark Muffin",
@@ -341,7 +351,7 @@
    "f": 10,
    "serving": "5 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-16"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Breakfast Syrup",
@@ -351,7 +361,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Broccoli Raisin Salad",
@@ -381,7 +391,7 @@
    "f": 2,
    "serving": "1 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Brussel Sprouts \"Cacio e Pepe\"",
@@ -391,7 +401,7 @@
    "f": 7,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-16"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "Buffalo Chicken Dip",
@@ -401,7 +411,7 @@
    "f": 23,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Buffalo Chicken Pizza",
@@ -411,7 +421,7 @@
    "f": 12,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Buffalo Chicken Salad",
@@ -421,7 +431,7 @@
    "f": 5,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Buffalo Chicken Wings",
@@ -441,7 +451,7 @@
    "f": 4.5,
    "serving": "2.5 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Buffalo Ranch Chicken Quesadilla",
@@ -451,7 +461,7 @@
    "f": 20,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-09-23"
+   "lastServed": "2026-12-07"
   },
   {
    "name": "Buffalo Roasted Broccoli",
@@ -461,7 +471,7 @@
    "f": 2,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-09-28"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "Buttermilk Coleslaw",
@@ -481,7 +491,7 @@
    "f": 4,
    "serving": "2 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Butternut Squash & Onion Pizza",
@@ -531,7 +541,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Cheddar Cheese",
@@ -541,7 +551,7 @@
    "f": 4.5,
    "serving": "0.5 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Cheerios",
@@ -591,7 +601,7 @@
    "f": 20,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Chicken Caesar Salad",
@@ -601,7 +611,7 @@
    "f": 5,
    "serving": "1 serving",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Chicken Cordon Bleu Sandwich",
@@ -625,13 +635,13 @@
   },
   {
    "name": "Chicken Gravy",
-   "cal": 25,
+   "cal": 10,
    "p": 0,
-   "c": 2,
-   "f": 1.5,
-   "serving": "2 Tbsp",
+   "c": 1,
+   "f": 0,
+   "serving": "1 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-10"
+   "lastServed": "2026-12-08"
   },
   {
    "name": "Chicken Gyro",
@@ -681,7 +691,7 @@
    "f": 16,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Chicken Salsa Wrap",
@@ -701,7 +711,7 @@
    "f": 12,
    "serving": "2 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-23"
+   "lastServed": "2026-12-09"
   },
   {
    "name": "Chicken Sausage Patty",
@@ -721,7 +731,7 @@
    "f": 4,
    "serving": "3.12 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Chicken Wings",
@@ -745,13 +755,13 @@
   },
   {
    "name": "Chilled Blueberries",
-   "cal": 20,
+   "cal": 40,
    "p": 0,
-   "c": 5,
+   "c": 9,
    "f": 0,
-   "serving": "0.25 cups",
+   "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-21"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Chilled Diced Pears",
@@ -795,13 +805,13 @@
   },
   {
    "name": "Chilled Strawberries",
-   "cal": 15,
+   "cal": 25,
    "p": 0,
-   "c": 4,
+   "c": 7,
    "f": 0,
-   "serving": "0.25 cups",
+   "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-21"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Chimichurri Ranch",
@@ -811,7 +821,7 @@
    "f": 3,
    "serving": "2 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-16"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Chocolate & Vanilla Smoothie",
@@ -831,7 +841,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Cilantro Lime Brown Rice",
@@ -871,7 +881,7 @@
    "f": 4.5,
    "serving": "0.5 cups",
    "meal": "Breakfast",
-   "lastServed": "2026-12-01"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Cinnamon Toast Crunch",
@@ -881,7 +891,7 @@
    "f": 2.5,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Citrus Aioli",
@@ -891,7 +901,7 @@
    "f": 15,
    "serving": "1.5 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-12"
+   "lastServed": "2026-12-10"
   },
   {
    "name": "Classic American Burger",
@@ -901,7 +911,7 @@
    "f": 15,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Classic American Cheeseburger",
@@ -911,7 +921,7 @@
    "f": 19,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Classic Cheese Pizza",
@@ -921,7 +931,7 @@
    "f": 15,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Classic Guacamole",
@@ -951,17 +961,27 @@
    "f": 18,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Corn",
-   "cal": 70,
-   "p": 2,
-   "c": 16,
-   "f": 0.5,
+   "cal": 35,
+   "p": 1,
+   "c": 8,
+   "f": 0,
+   "serving": "0.25 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-08"
+  },
+  {
+   "name": "Corn & Black Bean Salad",
+   "cal": 110,
+   "p": 4,
+   "c": 17,
+   "f": 4,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-10"
+   "lastServed": "2026-12-07"
   },
   {
    "name": "Corn & Pepper Salad",
@@ -971,7 +991,17 @@
    "f": 2,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-18"
+  },
+  {
+   "name": "Corn Salad with Ranch",
+   "cal": 80,
+   "p": 2,
+   "c": 16,
+   "f": 2.5,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Cowpoke Burger",
@@ -1011,7 +1041,7 @@
    "f": 9,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Cranberry Sauce",
@@ -1031,7 +1061,7 @@
    "f": 10,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-05"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Creamy Cheddar Cheese Sauce",
@@ -1041,7 +1071,7 @@
    "f": 5,
    "serving": "1 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Creamy Ranch Dressing",
@@ -1051,7 +1081,7 @@
    "f": 11,
    "serving": "1 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-21"
   },
   {
    "name": "Crinkle Cut French Fries",
@@ -1071,7 +1101,7 @@
    "f": 12,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Crispy Chicken Tenders",
@@ -1111,7 +1141,7 @@
    "f": 3.5,
    "serving": "1.37 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-24"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Deli Turkey",
@@ -1121,7 +1151,7 @@
    "f": 4.5,
    "serving": "3 oz portion",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Diced Chicken",
@@ -1131,7 +1161,7 @@
    "f": 4,
    "serving": "2.33 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Egg & Cheese Bagel Sandwich",
@@ -1141,7 +1171,7 @@
    "f": 8,
    "serving": "1 sandwich",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Egg & Cheese Sandwich",
@@ -1161,7 +1191,7 @@
    "f": 16,
    "serving": "1 sandwich",
    "meal": "Breakfast",
-   "lastServed": "2026-12-02"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Egg, Chicken Sausage & Cheese Breakfast Taco",
@@ -1171,7 +1201,7 @@
    "f": 10,
    "serving": "1 serving",
    "meal": "Breakfast",
-   "lastServed": "2026-12-01"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Egg, Turkey Bacon & Cheese Sandwich",
@@ -1221,7 +1251,7 @@
    "f": 9,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-19"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "Fresh Banana",
@@ -1251,7 +1281,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Fresh Caesar Salad",
@@ -1271,7 +1301,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Fresh Carrots",
@@ -1341,7 +1371,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Fresh Grape Tomatoes",
@@ -1351,7 +1381,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-16"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "Fresh Green Peppers Strips",
@@ -1381,7 +1411,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Fresh Orange Wedges",
@@ -1431,7 +1461,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Fresh Red Seedless Grapes",
@@ -1451,7 +1481,7 @@
    "f": 0,
    "serving": "0.12 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Fresh Whole Apple Gala",
@@ -1471,7 +1501,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Freshly Baked Potato",
@@ -1481,7 +1511,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Garlic & Herb Spice Blend",
@@ -1514,6 +1544,16 @@
    "lastServed": "2026-11-18"
   },
   {
+   "name": "German Potato Salad",
+   "cal": 160,
+   "p": 5,
+   "c": 27,
+   "f": 3.5,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-11"
+  },
+  {
    "name": "Graham Crackers",
    "cal": 90,
    "p": 1,
@@ -1531,7 +1571,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Green Beans",
@@ -1571,7 +1611,7 @@
    "f": 9,
    "serving": "1 sandwich",
    "meal": "Breakfast",
-   "lastServed": "2026-12-03"
+   "lastServed": "2026-12-17"
   },
   {
    "name": "Hamburger Pizza",
@@ -1581,7 +1621,7 @@
    "f": 15,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-17"
+   "lastServed": "2026-12-15"
   },
   {
    "name": "Hard Boiled Egg",
@@ -1595,13 +1635,13 @@
   },
   {
    "name": "Hawaiian Pizza",
-   "cal": 320,
-   "p": 19,
-   "c": 36,
+   "cal": 390,
+   "p": 23,
+   "c": 49,
    "f": 11,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-10-21"
+   "lastServed": "2026-12-09"
   },
   {
    "name": "Herb Roasted Potatoes",
@@ -1631,7 +1671,7 @@
    "f": 10,
    "serving": "1 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-15"
   },
   {
    "name": "Homemade Cornbread",
@@ -1641,7 +1681,7 @@
    "f": 11,
    "serving": "1 piece",
    "meal": "Lunch",
-   "lastServed": "2026-10-27"
+   "lastServed": "2026-12-15"
   },
   {
    "name": "Homemade French Toast Casserole",
@@ -1651,7 +1691,7 @@
    "f": 8,
    "serving": "2 slice",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-10-07"
+   "lastServed": "2026-12-09"
   },
   {
    "name": "Homemade Granola",
@@ -1661,7 +1701,17 @@
    "f": 8,
    "serving": "0.75 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
+  },
+  {
+   "name": "Homemade Mashed Potatoes",
+   "cal": 130,
+   "p": 3,
+   "c": 25,
+   "f": 2,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-08"
   },
   {
    "name": "Homemade Mediterranean Vinaigrette",
@@ -1671,7 +1721,7 @@
    "f": 14,
    "serving": "1 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-24"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Homemade Pesto Sauce",
@@ -1691,7 +1741,7 @@
    "f": 21,
    "serving": "2 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-16"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Honey",
@@ -1721,7 +1771,7 @@
    "f": 2.5,
    "serving": "1 packet",
    "meal": "Lunch",
-   "lastServed": "2026-11-18"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Honey Mustard",
@@ -1731,7 +1781,7 @@
    "f": 5,
    "serving": "1 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Honey Mustard Barbecue Chicken Sandwich",
@@ -1791,7 +1841,7 @@
    "f": 18,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Italian Meat Sauce",
@@ -1801,7 +1851,7 @@
    "f": 10,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-05"
+   "lastServed": "2026-12-03"
   },
   {
    "name": "Jalapeno Cheese Burger",
@@ -1841,7 +1891,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Korean Style Potato Salad",
@@ -1861,7 +1911,7 @@
    "f": 18,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-23"
+   "lastServed": "2026-12-21"
   },
   {
    "name": "Low Fat Chipotle Sour Cream",
@@ -1881,7 +1931,7 @@
    "f": 2.5,
    "serving": "1 each",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Low Fat Mozzarella String Cheese",
@@ -1891,7 +1941,7 @@
    "f": 6,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Macaroni and Cheese",
@@ -1915,13 +1965,13 @@
   },
   {
    "name": "Mango Chunks",
-   "cal": 25,
-   "p": 0,
-   "c": 6,
+   "cal": 50,
+   "p": 1,
+   "c": 12,
    "f": 0,
-   "serving": "0.25 cups",
+   "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-21"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Mango Chutney",
@@ -1941,7 +1991,7 @@
    "f": 3,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-14"
+   "lastServed": "2026-12-09"
   },
   {
    "name": "Marinara Sauce",
@@ -1951,7 +2001,7 @@
    "f": 2.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-16"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Marinated Tomato & Cucumber Salad",
@@ -1981,7 +2031,7 @@
    "f": 9,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Mediterranean Chickpeas",
@@ -2021,7 +2071,7 @@
    "f": 10,
    "serving": "2 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-12"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Moroccan Kale Chips",
@@ -2051,7 +2101,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Nashville Hot Chicken Sandwich",
@@ -2064,6 +2114,16 @@
    "lastServed": "2026-10-02"
   },
   {
+   "name": "Orange Chicken",
+   "cal": 300,
+   "p": 15,
+   "c": 28,
+   "f": 15,
+   "serving": "12 each",
+   "meal": "Lunch",
+   "lastServed": "2026-12-21"
+  },
+  {
    "name": "Orange Juice",
    "cal": 60,
    "p": 1,
@@ -2071,7 +2131,7 @@
    "f": 0,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Orange Sauce",
@@ -2121,7 +2181,7 @@
    "f": 2,
    "serving": "1 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-05"
+   "lastServed": "2026-12-03"
   },
   {
    "name": "Pepperoni",
@@ -2131,7 +2191,7 @@
    "f": 2.5,
    "serving": "3 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Pepperoni Flatbread",
@@ -2161,7 +2221,7 @@
    "f": 23,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-09-24"
+   "lastServed": "2026-12-01"
   },
   {
    "name": "Pickles",
@@ -2171,7 +2231,7 @@
    "f": 0,
    "serving": "4 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Pico de Gallo",
@@ -2211,7 +2271,7 @@
    "f": 13,
    "serving": "10 piece",
    "meal": "Lunch",
-   "lastServed": "2026-11-10"
+   "lastServed": "2026-12-08"
   },
   {
    "name": "Provolone Cheese",
@@ -2221,7 +2281,7 @@
    "f": 4,
    "serving": "0.5 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Pulled Pork",
@@ -2234,6 +2294,16 @@
    "lastServed": "2026-10-02"
   },
   {
+   "name": "Pure Honey",
+   "cal": 35,
+   "p": 0,
+   "c": 10,
+   "f": 0,
+   "serving": "1 each",
+   "meal": "Lunch",
+   "lastServed": "2026-12-16"
+  },
+  {
    "name": "Raspberry Dressing",
    "cal": 140,
    "p": 0,
@@ -2241,7 +2311,17 @@
    "f": 14,
    "serving": "1 ladle1oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-18"
+  },
+  {
+   "name": "Red and Green Bell Pepper Strips",
+   "cal": 10,
+   "p": 0,
+   "c": 2,
+   "f": 0,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Red Bell Pepper Strips",
@@ -2251,7 +2331,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-20"
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Reduced Sugar Lucky Charms",
@@ -2261,7 +2341,7 @@
    "f": 2,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Reduced Sugar Trix",
@@ -2271,7 +2351,7 @@
    "f": 1.5,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Reduced Sugar Vanilla Yogurt",
@@ -2281,7 +2361,7 @@
    "f": 1.5,
    "serving": "1 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-21"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Roasted Broccoli",
@@ -2291,7 +2371,7 @@
    "f": 2.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Roasted Butternut Squash",
@@ -2311,7 +2391,17 @@
    "f": 1.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-18"
+   "lastServed": "2026-12-21"
+  },
+  {
+   "name": "Roasted Cinnamon Butternut Squash",
+   "cal": 120,
+   "p": 2,
+   "c": 21,
+   "f": 4.5,
+   "serving": "0.5 cups",
+   "meal": "Lunch",
+   "lastServed": "2026-12-04"
   },
   {
    "name": "Roasted Cinnamon Sweet Potatoes",
@@ -2321,7 +2411,7 @@
    "f": 4.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-13"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Roasted Eggplant",
@@ -2331,7 +2421,7 @@
    "f": 4.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-08"
+   "lastServed": "2026-12-01"
   },
   {
    "name": "Roasted Ginger Orange Cauliflower",
@@ -2351,7 +2441,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-16"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Roasted Jerk Chicken Wings",
@@ -2371,7 +2461,7 @@
    "f": 10,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-08"
+   "lastServed": "2026-12-01"
   },
   {
    "name": "Roasted Pineapple",
@@ -2385,13 +2475,13 @@
   },
   {
    "name": "Roasted Red & Green Bell Peppers",
-   "cal": 70,
-   "p": 1,
-   "c": 6,
-   "f": 4.5,
+   "cal": 35,
+   "p": 0,
+   "c": 3,
+   "f": 2.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-30"
+   "lastServed": "2026-12-01"
   },
   {
    "name": "Roasted Sweet Potatoes",
@@ -2401,7 +2491,7 @@
    "f": 3,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-04"
+   "lastServed": "2026-12-09"
   },
   {
    "name": "Roasted Tomatoes with Rosemary",
@@ -2461,7 +2551,7 @@
    "f": 0,
    "serving": "1 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sassy Kidney Beans",
@@ -2491,7 +2581,7 @@
    "f": 0.5,
    "serving": "0.25 cups",
    "meal": "Lunch",
-   "lastServed": "2026-10-08"
+   "lastServed": "2026-12-01"
   },
   {
    "name": "Sauteed Peppers",
@@ -2541,7 +2631,7 @@
    "f": 9,
    "serving": "0.33 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Seasoned Black Beans",
@@ -2551,7 +2641,7 @@
    "f": 1,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Seasoned Corn",
@@ -2561,7 +2651,7 @@
    "f": 2.5,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Seasoned Crinkle Cut Fries",
@@ -2571,7 +2661,17 @@
    "f": 5,
    "serving": "1.5 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-21"
+  },
+  {
+   "name": "Shepherd's Pie",
+   "cal": 350,
+   "p": 24,
+   "c": 28,
+   "f": 16,
+   "serving": "1 piece",
+   "meal": "Lunch",
+   "lastServed": "2026-12-17"
   },
   {
    "name": "Shredded Cheddar Cheese",
@@ -2581,7 +2681,7 @@
    "f": 9,
    "serving": "1 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Shredded Lettuce",
@@ -2591,7 +2691,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Shredded Mozzarella Cheese",
@@ -2601,7 +2701,7 @@
    "f": 5,
    "serving": "1 oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Shredded Romaine Lettuce",
@@ -2611,7 +2711,7 @@
    "f": 0,
    "serving": "0.25 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sliced Banana",
@@ -2631,7 +2731,7 @@
    "f": 1,
    "serving": "1 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sliced Cucumbers",
@@ -2641,7 +2741,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-11"
   },
   {
    "name": "Sliced Deli Ham",
@@ -2651,7 +2751,7 @@
    "f": 2,
    "serving": "3 oz portion",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sliced Jalapenos",
@@ -2661,7 +2761,7 @@
    "f": 0,
    "serving": "1 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sliced Tomatoes",
@@ -2671,7 +2771,7 @@
    "f": 0,
    "serving": "3 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Soft Flour Tortilla",
@@ -2681,7 +2781,7 @@
    "f": 6,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sour Cream",
@@ -2691,7 +2791,7 @@
    "f": 4.5,
    "serving": "2 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Southwestern Ranch Dipping Sauce",
@@ -2701,7 +2801,7 @@
    "f": 18,
    "serving": "2 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-16"
+   "lastServed": "2026-12-14"
   },
   {
    "name": "Spicy Chicken Sandwich",
@@ -2711,7 +2811,7 @@
    "f": 11,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Spicy Curry Potatoes",
@@ -2741,7 +2841,7 @@
    "f": 0,
    "serving": "1 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-18"
   },
   {
    "name": "Spinach and Cranberry Salad",
@@ -2791,7 +2891,7 @@
    "f": 0.5,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Strawberry Banana Smoothie",
@@ -2801,7 +2901,7 @@
    "f": 1.5,
    "serving": "14 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Strawberry Cream Cheese Stuffed Bagel",
@@ -2821,7 +2921,7 @@
    "f": 9,
    "serving": "1 serving",
    "meal": "Lunch, Breakfast",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Strawberry Smoothie",
@@ -2831,7 +2931,17 @@
    "f": 1.5,
    "serving": "12 fl oz",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
+  },
+  {
+   "name": "Sunbutter",
+   "cal": 200,
+   "p": 7,
+   "c": 7,
+   "f": 16,
+   "serving": "2 Tbsp",
+   "meal": "Lunch",
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Sunbutter & Grape Jelly Sandwich",
@@ -2841,7 +2951,7 @@
    "f": 34,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Supreme Pizza",
@@ -2851,7 +2961,7 @@
    "f": 20,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-24"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Sweet & Spicy Caramelized Sweet Potatoes",
@@ -2891,7 +3001,7 @@
    "f": 6,
    "serving": "2 oz",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-21"
   },
   {
    "name": "Teriyaki Chicken Wings",
@@ -2911,7 +3021,7 @@
    "f": 4,
    "serving": "2 oz meat",
    "meal": "Lunch",
-   "lastServed": "2026-11-06"
+   "lastServed": "2026-12-10"
   },
   {
    "name": "Toasted Cheese Sandwich",
@@ -2951,7 +3061,7 @@
    "f": 22,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Tomato Vinaigrette",
@@ -2961,7 +3071,7 @@
    "f": 7,
    "serving": "2 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-18"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Tortilla Chips",
@@ -2971,7 +3081,7 @@
    "f": 12,
    "serving": "2 oz portion",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Tossed Side Salad",
@@ -3051,7 +3161,7 @@
    "f": 14,
    "serving": "1 sandwich",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Turkey, Cheese, Flatbread & Cucumber Bento Box",
@@ -3101,7 +3211,7 @@
    "f": 15,
    "serving": "1 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-18"
+   "lastServed": "2026-12-16"
   },
   {
    "name": "Walking Taco Nacho Cheese Doritos Tortilla Chips",
@@ -3121,7 +3231,7 @@
    "f": 6,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Apple Cinnamon Muffin",
@@ -3131,7 +3241,7 @@
    "f": 6,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Blueberry Muffin",
@@ -3141,7 +3251,7 @@
    "f": 6,
    "serving": "1 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Dinner Roll",
@@ -3151,7 +3261,7 @@
    "f": 3,
    "serving": "2 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain French Toast Sticks",
@@ -3181,7 +3291,7 @@
    "f": 3.5,
    "serving": "1 each",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Pancake Bites",
@@ -3191,7 +3301,7 @@
    "f": 23,
    "serving": "6 each",
    "meal": "Breakfast",
-   "lastServed": "2026-12-04"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Sliced Bread",
@@ -3201,7 +3311,7 @@
    "f": 2,
    "serving": "2 slice",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Whole Grain Toasted Garlic Bread",
@@ -3231,7 +3341,7 @@
    "f": 0.5,
    "serving": "1 Tbsp",
    "meal": "Lunch",
-   "lastServed": "2026-11-30"
+   "lastServed": "2026-12-22"
   },
   {
    "name": "Zucchini Sticks",

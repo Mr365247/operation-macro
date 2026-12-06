@@ -1,7 +1,7 @@
 {
  "school": "North Providence High School",
  "source": "https://npsd.nutrislice.com/menu/north-providence-high",
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "items": [
   {
    "name": "Aloha Pizza",
@@ -2021,7 +2021,7 @@
    "f": 0,
    "serving": "0.5 cups",
    "meal": "Lunch",
-   "lastServed": "2026-11-19"
+   "lastServed": "2026-12-08"
   },
   {
    "name": "Mayonnaise",
@@ -2042,6 +2042,16 @@
    "serving": "0.5 cups",
    "meal": "Lunch",
    "lastServed": "2026-11-18"
+  },
+  {
+   "name": "Memphis Style BBQ Sauce",
+   "cal": 30,
+   "p": 0,
+   "c": 7,
+   "f": 0,
+   "serving": "1 fl oz",
+   "meal": "Lunch",
+   "lastServed": "2026-12-02"
   },
   {
    "name": "Mexican Pepper Tomato & Olive Pizza",
@@ -2152,6 +2162,16 @@
    "serving": "0.5 cups",
    "meal": "Lunch",
    "lastServed": "2026-10-29"
+  },
+  {
+   "name": "Oven Roasted Chicken Drumstick",
+   "cal": 150,
+   "p": 17,
+   "c": 2,
+   "f": 8,
+   "serving": "1 each",
+   "meal": "Lunch",
+   "lastServed": "2026-12-02"
   },
   {
    "name": "Peaches and Cream Overnight Oatmeal",
@@ -2665,10 +2685,10 @@
   },
   {
    "name": "Shepherd's Pie",
-   "cal": 350,
-   "p": 24,
-   "c": 28,
-   "f": 16,
+   "cal": 270,
+   "p": 18,
+   "c": 20,
+   "f": 12,
    "serving": "1 piece",
    "meal": "Lunch",
    "lastServed": "2026-12-17"

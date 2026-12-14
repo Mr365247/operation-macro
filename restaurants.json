@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "chains": {
   "chickfila": {
    "name": "Chick-fil-A",
@@ -9,7 +9,7 @@
     "cfa"
    ],
    "source": "https://www.chick-fil-a.com/nutrition-allergens",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Chick-fil-A Chick-n-Minis",
@@ -2213,10 +2213,10 @@
     },
     {
      "name": "White Bun (Unbuttered)",
-     "serving": "54g",
+     "serving": "57g",
      "cal": 150,
-     "f": 1,
-     "c": 28,
+     "f": 3,
+     "c": 29,
      "p": 5
     },
     {
@@ -2925,7 +2925,7 @@
     "dd"
    ],
    "source": "https://www.dunkindonuts.com/en/menu/nutrition",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Peppermint Mocha Coffee Chiller",
@@ -9104,7 +9104,7 @@
     "wendy"
    ],
    "source": "https://order.wendys.com/us/en/national/menu",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Dave's Single",
@@ -9242,15 +9242,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "4 PC. Spicy Chicken Nuggets",
-     "serving": "",
-     "cal": 190,
-     "f": 12,
-     "c": 11,
-     "p": 10,
-     "carbsEstimated": true
-    },
-    {
      "name": "6 PC. Spicy Chicken Nuggets",
      "serving": "",
      "cal": 280,
@@ -9296,21 +9287,21 @@
      "carbsEstimated": true
     },
     {
+     "name": "Large Natural-Cut Fries",
+     "serving": "",
+     "cal": 470,
+     "f": 21,
+     "c": 63,
+     "p": 7,
+     "carbsEstimated": true
+    },
+    {
      "name": "Small Chili",
      "serving": "",
      "cal": 280,
      "f": 12,
      "c": 24,
      "p": 19,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Large Chili",
-     "serving": "",
-     "cal": 370,
-     "f": 17,
-     "c": 29,
-     "p": 25,
      "carbsEstimated": true
     },
     {
@@ -9350,12 +9341,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Natural-Cut Fries",
+     "name": "Medium Classic Chocolate Frosty",
      "serving": "",
-     "cal": 470,
-     "f": 21,
-     "c": 63,
-     "p": 7,
+     "cal": 390,
+     "f": 12,
+     "c": 59,
+     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -9374,15 +9365,6 @@
      "f": 15,
      "c": 79,
      "p": 15,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Jr. Vanilla Frosty",
-     "serving": "",
-     "cal": 190,
-     "f": 6,
-     "c": 28,
-     "p": 6,
      "carbsEstimated": true
     },
     {
@@ -9431,12 +9413,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Classic Chocolate Frosty",
+     "name": "10 PC. Spicy Chicken Nuggets",
      "serving": "",
-     "cal": 390,
-     "f": 12,
-     "c": 59,
-     "p": 12,
+     "cal": 470,
+     "f": 31,
+     "c": 22,
+     "p": 26,
      "carbsEstimated": true
     },
     {
@@ -9458,12 +9440,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Chili & Cheese Baked Potato",
+     "name": "4 PC. Spicy Chicken Nuggets",
      "serving": "",
-     "cal": 490,
-     "f": 14,
-     "c": 70,
-     "p": 21,
+     "cal": 190,
+     "f": 12,
+     "c": 11,
+     "p": 10,
      "carbsEstimated": true
     },
     {
@@ -9494,12 +9476,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "10 PC. Spicy Chicken Nuggets",
+     "name": "Small Coca-Cola",
      "serving": "",
-     "cal": 470,
-     "f": 31,
-     "c": 22,
-     "p": 26,
+     "cal": 180,
+     "f": 0,
+     "c": 45,
+     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -9521,12 +9503,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Diet Coke",
+     "name": "Large Chili",
      "serving": "",
-     "cal": 0,
-     "f": 0,
-     "c": 0,
-     "p": 0,
+     "cal": 370,
+     "f": 17,
+     "c": 29,
+     "p": 25,
      "carbsEstimated": true
     },
     {
@@ -9584,11 +9566,11 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Coca-Cola",
+     "name": "Medium Sprite",
      "serving": "",
-     "cal": 180,
+     "cal": 240,
      "f": 0,
-     "c": 45,
+     "c": 60,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9598,15 +9580,6 @@
      "cal": 300,
      "f": 0,
      "c": 75,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Small Fanta Orange",
-     "serving": "",
-     "cal": 180,
-     "f": 0,
-     "c": 45,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9656,11 +9629,11 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Sprite",
+     "name": "Small All-Natural Lemonade",
      "serving": "",
-     "cal": 240,
+     "cal": 190,
      "f": 0,
-     "c": 60,
+     "c": 48,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9683,12 +9656,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Minute Maid Light Lemonade",
+     "name": "Chili & Cheese Baked Potato",
      "serving": "",
-     "cal": 10,
-     "f": 0,
-     "c": 3,
-     "p": 0,
+     "cal": 490,
+     "f": 14,
+     "c": 70,
+     "p": 21,
      "carbsEstimated": true
     },
     {
@@ -9728,11 +9701,11 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small All-Natural Lemonade",
+     "name": "Large Strawberry Lemonade",
      "serving": "",
-     "cal": 190,
+     "cal": 430,
      "f": 0,
-     "c": 48,
+     "c": 108,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9746,11 +9719,11 @@
      "carbsEstimated": true
     },
     {
-     "name": "Pure Life Bottled Water",
+     "name": "Small Minute Maid Light Lemonade",
      "serving": "",
-     "cal": 0,
+     "cal": 10,
      "f": 0,
-     "c": 0,
+     "c": 3,
      "p": 0,
      "carbsEstimated": true
     },
@@ -9800,16 +9773,7 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Strawberry Lemonade",
-     "serving": "",
-     "cal": 430,
-     "f": 0,
-     "c": 108,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Coca-Cola Zero Sugar",
+     "name": "Small Coca-Cola Zero Sugar",
      "serving": "",
      "cal": 0,
      "f": 0,
@@ -9818,7 +9782,16 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Coca-Cola Zero Sugar",
+     "name": "Pure Life Bottled Water",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Large Coca-Cola Zero Sugar",
      "serving": "",
      "cal": 0,
      "f": 0,
@@ -9872,6 +9845,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Medium Coca-Cola Zero Sugar",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Sausage Gravy & Biscuit",
      "serving": "",
      "cal": 410,
@@ -9881,12 +9863,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Coca-Cola Zero Sugar",
+     "name": "Bacon, Egg & Cheese Biscuit",
      "serving": "",
-     "cal": 0,
-     "f": 0,
-     "c": 0,
-     "p": 0,
+     "cal": 420,
+     "f": 24,
+     "c": 34,
+     "p": 17,
      "carbsEstimated": true
     },
     {
@@ -9935,21 +9917,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Honest Kids Fruit Punch",
-     "serving": "",
-     "cal": 35,
-     "f": 0,
-     "c": 9,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Bacon, Egg & Cheese Biscuit",
+     "name": "Bacon Double Stack",
      "serving": "",
      "cal": 420,
      "f": 24,
-     "c": 34,
-     "p": 17,
+     "c": 25,
+     "p": 26,
      "carbsEstimated": true
     },
     {
@@ -9971,12 +9944,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Breakfast Baconator",
+     "name": "Honest Kids Fruit Punch",
      "serving": "",
-     "cal": 630,
-     "f": 42,
-     "c": 33,
-     "p": 30,
+     "cal": 35,
+     "f": 0,
+     "c": 9,
+     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -9998,12 +9971,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Bacon Double Stack",
+     "name": "Cheese Fries",
      "serving": "",
-     "cal": 420,
-     "f": 24,
-     "c": 25,
-     "p": 26,
+     "cal": 470,
+     "f": 27,
+     "c": 45,
+     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -10025,15 +9998,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "Kid Dr Pepper",
-     "serving": "",
-     "cal": 100,
-     "f": 0,
-     "c": 25,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
      "name": "Kid Coca-Cola Zero Sugar",
      "serving": "",
      "cal": 0,
@@ -10043,12 +10007,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Cheese Fries",
+     "name": "Kid Fanta Orange",
      "serving": "",
-     "cal": 470,
-     "f": 27,
-     "c": 45,
-     "p": 12,
+     "cal": 100,
+     "f": 0,
+     "c": 25,
+     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -10088,6 +10052,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Kid Dr Pepper",
+     "serving": "",
+     "cal": 100,
+     "f": 0,
+     "c": 25,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Spicy Nuggs Party Pack",
      "serving": "",
      "cal": 2340,
@@ -10115,21 +10088,21 @@
      "carbsEstimated": true
     },
     {
+     "name": "Single Big Bacon Classic",
+     "serving": "",
+     "cal": 600,
+     "f": 37,
+     "c": 32,
+     "p": 35,
+     "carbsEstimated": true
+    },
+    {
      "name": "Big Bacon Classic Double",
      "serving": "",
      "cal": 850,
      "f": 55,
      "c": 34,
      "p": 55,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Big Bacon Classic Triple",
-     "serving": "",
-     "cal": 1140,
-     "f": 77,
-     "c": 35,
-     "p": 77,
      "carbsEstimated": true
     },
     {
@@ -10142,20 +10115,20 @@
      "carbsEstimated": true
     },
     {
+     "name": "Breakfast Baconator",
+     "serving": "",
+     "cal": 630,
+     "f": 42,
+     "c": 33,
+     "p": 30,
+     "carbsEstimated": true
+    },
+    {
      "name": "Value Diet Coke&#174;",
      "serving": "",
      "cal": 0,
      "f": 0,
      "c": 0,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Kid Fanta Orange",
-     "serving": "",
-     "cal": 100,
-     "f": 0,
-     "c": 25,
      "p": 0,
      "carbsEstimated": true
     },
@@ -10169,11 +10142,29 @@
      "carbsEstimated": true
     },
     {
+     "name": "Small Fanta Orange",
+     "serving": "",
+     "cal": 180,
+     "f": 0,
+     "c": 45,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Value Coca-Cola Zero Sugar",
      "serving": "",
      "cal": 0,
      "f": 0,
      "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Value Dr Pepper &#174;",
+     "serving": "",
+     "cal": 140,
+     "f": 0,
+     "c": 35,
      "p": 0,
      "carbsEstimated": true
     },
@@ -10196,11 +10187,29 @@
      "carbsEstimated": true
     },
     {
+     "name": "Value Hi-C Flashin' Fruit Punch",
+     "serving": "",
+     "cal": 160,
+     "f": 0,
+     "c": 40,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Value Minute Maid&#174; Light Lemonade",
      "serving": "",
      "cal": 5,
      "f": 0,
      "c": 1,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Diet Coke",
+     "serving": "",
+     "cal": 0,
+     "f": 0,
+     "c": 0,
      "p": 0,
      "carbsEstimated": true
     },
@@ -10241,30 +10250,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Single Big Bacon Classic",
-     "serving": "",
-     "cal": 600,
-     "f": 37,
-     "c": 32,
-     "p": 35,
-     "carbsEstimated": true
-    },
-    {
      "name": "Parmesan Caesar Salad",
      "serving": "",
      "cal": 520,
      "f": 36,
      "c": 15,
      "p": 34,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Apple Pecan Salad",
-     "serving": "",
-     "cal": 510,
-     "f": 25,
-     "c": 40,
-     "p": 31,
      "carbsEstimated": true
     },
     {
@@ -10286,12 +10277,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Regular Hot Coffee",
+     "name": "Homestyle French Toast Sticks, 6 PC",
      "serving": "",
-     "cal": 5,
-     "f": 0,
-     "c": 1,
-     "p": 0,
+     "cal": 630,
+     "f": 27,
+     "c": 81,
+     "p": 16,
      "carbsEstimated": true
     },
     {
@@ -10322,15 +10313,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "Value Hi-C Flashin' Fruit Punch",
-     "serving": "",
-     "cal": 160,
-     "f": 0,
-     "c": 40,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
      "name": "Value Diet Dr. Pepper",
      "serving": "",
      "cal": 0,
@@ -10358,12 +10340,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Diet Dr. Pepper",
+     "name": "Jr. Vanilla Frosty",
      "serving": "",
-     "cal": 0,
-     "f": 0,
-     "c": 0,
-     "p": 0,
+     "cal": 190,
+     "f": 6,
+     "c": 28,
+     "p": 6,
      "carbsEstimated": true
     },
     {
@@ -10412,21 +10394,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Value Dr Pepper &#174;",
+     "name": "Kids' All-Natural Lemonade",
      "serving": "",
-     "cal": 140,
+     "cal": 130,
      "f": 0,
-     "c": 35,
+     "c": 33,
      "p": 0,
      "carbsEstimated": true
     },
     {
-     "name": "Pineapple Mango Lemonade",
+     "name": "Apple Pecan Salad",
      "serving": "",
-     "cal": 160,
-     "f": 0,
+     "cal": 510,
+     "f": 25,
      "c": 40,
-     "p": 0,
+     "p": 31,
      "carbsEstimated": true
     },
     {
@@ -10466,12 +10448,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Caramel Crunch Vanilla Frosty Fusion",
+     "name": "Pineapple Mango Lemonade",
      "serving": "",
-     "cal": 580,
-     "f": 14,
-     "c": 102,
-     "p": 12,
+     "cal": 160,
+     "f": 0,
+     "c": 40,
+     "p": 0,
      "carbsEstimated": true
     },
     {
@@ -10538,21 +10520,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small OREO Brownie Chocolate Frosty Fusion",
+     "name": "Medium Caramel Crunch Vanilla Frosty Fusion",
      "serving": "",
-     "cal": 500,
-     "f": 23,
-     "c": 63,
-     "p": 10,
+     "cal": 580,
+     "f": 14,
+     "c": 102,
+     "p": 12,
      "carbsEstimated": true
     },
     {
-     "name": "Homestyle French Toast Sticks, 6 PC",
+     "name": "Medium OREO Brownie Chocolate Frosty Fusion",
      "serving": "",
-     "cal": 630,
-     "f": 27,
-     "c": 81,
-     "p": 16,
+     "cal": 660,
+     "f": 29,
+     "c": 87,
+     "p": 13,
      "carbsEstimated": true
     },
     {
@@ -10619,21 +10601,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Kids' All-Natural Lemonade",
+     "name": "Small Caramel Vanilla Frosty Swirl",
      "serving": "",
-     "cal": 130,
-     "f": 0,
-     "c": 33,
-     "p": 0,
+     "cal": 370,
+     "f": 9,
+     "c": 63,
+     "p": 9,
      "carbsEstimated": true
     },
     {
-     "name": "Medium Caramel Vanilla Frosty Swirl",
+     "name": "Big Bacon Classic Triple",
      "serving": "",
-     "cal": 460,
-     "f": 12,
-     "c": 76,
-     "p": 12,
+     "cal": 1140,
+     "f": 77,
+     "c": 35,
+     "p": 77,
      "carbsEstimated": true
     },
     {
@@ -10700,21 +10682,12 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Caramel Chocolate Frosty Swirl",
+     "name": "Medium Caramel Chocolate Frosty Swirl",
      "serving": "",
-     "cal": 370,
-     "f": 10,
-     "c": 61,
-     "p": 9,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Small Caramel Vanilla Frosty Swirl",
-     "serving": "",
-     "cal": 370,
-     "f": 9,
-     "c": 63,
-     "p": 9,
+     "cal": 460,
+     "f": 12,
+     "c": 76,
+     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -10763,21 +10736,21 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Vanilla Cold Brew with Cream",
+     "name": "Medium Caramel Vanilla Frosty Swirl",
      "serving": "",
-     "cal": 190,
-     "f": 8,
-     "c": 29,
-     "p": 1,
+     "cal": 460,
+     "f": 12,
+     "c": 76,
+     "p": 12,
      "carbsEstimated": true
     },
     {
-     "name": "Medium OREO Brownie Chocolate Frosty Fusion",
+     "name": "Large Vanilla Cold Brew with Cream",
      "serving": "",
-     "cal": 660,
-     "f": 29,
-     "c": 87,
-     "p": 13,
+     "cal": 270,
+     "f": 12,
+     "c": 40,
+     "p": 1,
      "carbsEstimated": true
     },
     {
@@ -10817,7 +10790,7 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Chocolate Cold Brew with Cream",
+     "name": "Medium Vanilla Cold Brew with Cream",
      "serving": "",
      "cal": 190,
      "f": 8,
@@ -10835,11 +10808,20 @@
      "carbsEstimated": true
     },
     {
-     "name": "Small Cold Brew with Cream and Sugar",
+     "name": "Medium Diet Dr. Pepper",
      "serving": "",
-     "cal": 110,
-     "f": 4,
-     "c": 18,
+     "cal": 0,
+     "f": 0,
+     "c": 0,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Medium Cold Brew with Cream and Sugar",
+     "serving": "",
+     "cal": 190,
+     "f": 8,
+     "c": 29,
      "p": 1,
      "carbsEstimated": true
     },
@@ -10853,20 +10835,38 @@
      "carbsEstimated": true
     },
     {
-     "name": "Large Vanilla Cold Brew with Cream",
-     "serving": "",
-     "cal": 270,
-     "f": 12,
-     "c": 40,
-     "p": 1,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Cold Brew with Cream and Sugar",
+     "name": "Medium Chocolate Cold Brew with Cream",
      "serving": "",
      "cal": 190,
      "f": 8,
      "c": 29,
+     "p": 1,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small OREO Brownie Chocolate Frosty Fusion",
+     "serving": "",
+     "cal": 500,
+     "f": 23,
+     "c": 63,
+     "p": 10,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Caramel Chocolate Frosty Swirl",
+     "serving": "",
+     "cal": 370,
+     "f": 10,
+     "c": 61,
+     "p": 9,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Cold Brew with Cream and Sugar",
+     "serving": "",
+     "cal": 110,
+     "f": 4,
+     "c": 18,
      "p": 1,
      "carbsEstimated": true
     },
@@ -10903,6 +10903,15 @@
      "cal": 230,
      "f": 0,
      "c": 58,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
+     "name": "Small Regular Hot Coffee",
+     "serving": "",
+     "cal": 5,
+     "f": 0,
+     "c": 1,
      "p": 0,
      "carbsEstimated": true
     },
@@ -10979,6 +10988,15 @@
      "carbsEstimated": true
     },
     {
+     "name": "Medium Watermelon Lemonade",
+     "serving": "",
+     "cal": 330,
+     "f": 0,
+     "c": 83,
+     "p": 0,
+     "carbsEstimated": true
+    },
+    {
      "name": "Large Watermelon Lemonade",
      "serving": "",
      "cal": 420,
@@ -11042,15 +11060,6 @@
      "carbsEstimated": true
     },
     {
-     "name": "Medium Watermelon Lemonade",
-     "serving": "",
-     "cal": 330,
-     "f": 0,
-     "c": 83,
-     "p": 0,
-     "carbsEstimated": true
-    },
-    {
      "name": "Small Watermelon Sparkling Energy",
      "serving": "",
      "cal": 190,
@@ -11084,15 +11093,6 @@
      "f": 16,
      "c": 15,
      "p": 14,
-     "carbsEstimated": true
-    },
-    {
-     "name": "Medium Caramel Chocolate Frosty Swirl",
-     "serving": "",
-     "cal": 460,
-     "f": 12,
-     "c": 76,
-     "p": 12,
      "carbsEstimated": true
     },
     {
@@ -11258,7 +11258,7 @@
     "mickey ds"
    ],
    "source": "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Baked Hot Apple Pie",
@@ -13179,6 +13179,46 @@
      "f": 19,
      "c": 69,
      "p": 13
+    },
+    {
+     "name": "Cheese Pizza Dipping Sauce",
+     "serving": "",
+     "cal": 100,
+     "f": 10,
+     "c": 2,
+     "p": 1
+    },
+    {
+     "name": "Mcflurry Everything Sundae (regular)",
+     "serving": "",
+     "cal": 620,
+     "f": 20,
+     "c": 96,
+     "p": 12
+    },
+    {
+     "name": "Mcflurry Everything Sundae (mini)",
+     "serving": "",
+     "cal": 450,
+     "f": 15,
+     "c": 69,
+     "p": 8
+    },
+    {
+     "name": "Large Fries With Mcshaker Pizza Seasoning",
+     "serving": "",
+     "cal": 510,
+     "f": 23,
+     "c": 69,
+     "p": 8
+    },
+    {
+     "name": "Medium Fries Mcshaker Pizza Seasoning",
+     "serving": "",
+     "cal": 340,
+     "f": 15,
+     "c": 46,
+     "p": 5
     }
    ]
   },
@@ -13188,7 +13228,7 @@
     "subway"
    ],
    "source": "https://www.subway.com/en-us/menunutrition/nutrition",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "6\" Steak Philly",
@@ -15820,7 +15860,7 @@
     "fiveguys"
    ],
    "source": "https://www.fiveguys.com/nutritional-allergy-information/",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Mini Fries",
@@ -22387,7 +22427,7 @@
     "wayback burgers"
    ],
    "source": "https://waybackburgers.com/nutritional-info/",
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "items": [
     {
      "name": "Classic",
@@ -22899,7 +22939,7 @@
  "status": {
   "chickfila": "ok: 363 items",
   "dunkin": "ok: 771 items",
-  "mcdonalds": "ok: 240 items",
+  "mcdonalds": "ok: 245 items",
   "subway": "ok: 200 items",
   "wayback": "ok: 56 items",
   "fiveguys": "ok: 78 items",
